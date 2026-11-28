@@ -1,5 +1,12 @@
 # Cross-Sensor Generalization of MLS Point-Cloud Semantic Segmentation
 
+<p>
+  <a href="https://www.mdpi.com/2072-4292/18/23/4120"><img src="https://img.shields.io/badge/Paper-Remote%20Sensing%202026-0b5ea8?logo=readthedocs&logoColor=white" alt="Paper"></a>
+  <a href="https://doi.org/10.3390/rs18234120"><img src="https://img.shields.io/badge/DOI-10.3390%2Frs18234120-blue" alt="DOI"></a>
+</p>
+
+Official code for **[Cross-Sensor Generalization of MLS Point-Cloud Semantic Segmentation](https://www.mdpi.com/2072-4292/18/23/4120)**, *Remote Sensing* 18(23), 4120, 2026.
+
 A model trained on one mobile laser scanning (MLS) sensor loses accuracy on another, because each LiDAR samples the scene differently. We study this with three labelled MLS sensors and one unlabelled operational target, an Ordnance Survey point cloud of Southampton captured with a Hesai PandarXT-32, and give a simple target-free baseline: train one off-the-shelf Point Transformer V3 on several labelled sensors at once.
 
 ![Method overview](assets/fig_method.png)
@@ -168,6 +175,25 @@ preprocess/   per-dataset preprocessing, unified labels, joint and LOSO splits
 configs/      PTv3 configs: single-source, joint, LOSO (Recipe A / A+B), self-training, intensity variants
 scripts/      training launcher, inference, evaluation, seed replicates, sensor sampling statistics
 assets/       figures used in this README
+```
+
+## Citation
+
+If you use this code or the findings, please cite:
+
+```bibtex
+@Article{rs18234120,
+AUTHOR = {Goo, June Moh and Zeng, Zichao and Cavazzi, Stefano and Gillespie, James and Boehm, Jan},
+TITLE = {Cross-Sensor Generalization of MLS Point-Cloud Semantic Segmentation},
+JOURNAL = {Remote Sensing},
+VOLUME = {18},
+YEAR = {2026},
+NUMBER = {23},
+ARTICLE-NUMBER = {4120},
+URL = {https://www.mdpi.com/2072-4292/18/23/4120},
+ISSN = {2072-4292},
+DOI = {10.3390/rs18234120}
+}
 ```
 
 ## Acknowledgements
